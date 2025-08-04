@@ -1,0 +1,125 @@
+header {
+    background: url(images/central_park.jpg) center no-repeat;  /* place image as background */
+    background-size: cover;
+    height: 400px; /* give header some height to display the background image */
+    padding-top: 100px;
+    padding-left: 100px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+  }
+  li {
+    list-style-type: none;
+    display: inline;
+    padding: 0 20px;
+  }
+  li a {
+    text-decoration: none; /* Remove Underline */
+  }
+  li a:link {
+    color: #000; /* Before Click */
+  }
+  li a:visited {
+    color:#818db3; /* After Click */
+  }
+  li a:hover {
+    color:#333; /* Mouse Over */
+  }
+  li a:active {
+    color:#753a30; /* Mouse Down */
+  }
+  nav {
+    background-color:rgb(255, 245, 238);
+    height: 50px;
+    text-align: center;
+    padding-top: 2px;
+  }
+  main {
+    margin: 80px 50px 50px 50px;
+  }
+  
+  .cards {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .card {
+    flex: 1;
+  }
+  
+  .card img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+  
+  main h1 {
+    color:rgb(129, 141, 179);
+    font-family: arial;
+  }
+  footer {
+    height: 40px;
+    background-color:rgb(129, 141, 179);
+    text-align: center;
+    padding-top: 20px;
+    color:rgb(211, 218, 240);
+  }
+
+/* Media Queries for Responsive Design */
+
+/* Mobile styles (less than 600px) */
+@media screen and (max-width: 599px) {
+  header {
+    height: 300px;
+    padding-top: 50px;
+    padding-left: 20px;
+    font-size: 48px !important;
+    text-align: center;
+    padding-left: 0;
+  }
+  
+  nav {
+    padding: 10px;
+  }
+  
+  li {
+    display: block;
+    padding: 10px 0;
+  }
+  
+  main {
+    margin: 40px 20px 20px 20px;
+  }
+  
+  .cards {
+    flex-direction: column;
+  }
+  
+  .card {
+    margin-bottom: 20px;
+  }
+}
+
+/* Desktop styles (600px and higher) */
+@media screen and (min-width: 600px) {
+  .cards {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+  
+  .card {
+    flex: 1;
+    margin: 0 10px;
+  }
+  
+  .card:first-child {
+    margin-left: 0;
+  }
+  
+  .card:last-child {
+    margin-right: 0;
+  }
+}
